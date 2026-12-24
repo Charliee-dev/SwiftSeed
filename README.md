@@ -38,7 +38,8 @@ Only download and share what you have the right to.
 - **Uses your full connection.** Ordinary files download over up to 8 connections at once. There is no speed limit unless you set one.
 - **Time left** on every download and the time it will finish, with an estimate before you start.
 - **Shows who made a program.** SwiftSeed checks the digital signature of finished EXE and MSI files from websites, and tells you if the maker cannot be verified.
-- **Pause and resume**, also after closing the app or restarting the PC.
+- **Carries on after anything.** If the internet drops, the PC shuts down or the power goes out, downloads continue from where they stopped. While something is unfinished, SwiftSeed reopens when you next sign in to Windows. You can turn that off in Settings. A few websites cannot continue a stopped download, so those files start again.
+- **Pause and resume** whenever you like.
 - **Choose files** inside a torrent, and reuse files you already have.
 - **Finish by a set time.** Other torrents slow down if one is running late.
 - **Explains slow downloads** in plain words, and warns about files that can run code.
