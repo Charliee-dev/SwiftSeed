@@ -1,90 +1,140 @@
+<div align="center">
+
+<img src="docs/logo.svg" width="88" alt="">
+
 # SwiftSeed
 
-A small, fast downloader for Windows. It handles torrents and ordinary files in one simple window, and can take over downloads from your browser.
+**Download torrents and ordinary files on Windows, in one simple window.**
 
-![SwiftSeed downloading two files](docs/screenshot.png)
+<a href="https://github.com/Charliee-dev/SwiftSeed/releases/latest/download/SwiftSeed.exe"><img src="docs/download.svg" width="260" alt="Download for Windows"></a>
 
-## Download
+Free. No installation, account or adverts. About 10 MB, for Windows 10 and 11 (64-bit).
 
-Get **SwiftSeed.exe** from the [latest release](../../releases/latest) and open it. There is nothing to install.
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/app-dark.png">
+  <img src="docs/app-light.png" width="860" alt="SwiftSeed downloading a video, a program and a ZIP file, with the time left for each">
+</picture>
 
-Windows may say **"Windows protected your PC"**, because the EXE is not signed with a paid certificate. Click **More info**, then **Run anyway**. You can compare the file's SHA-256 with the one on the release page.
+</div>
 
-Works on Windows 10 and 11, 64-bit. It uses Microsoft Edge WebView2, which Windows 11 and most Windows 10 PCs already have.
+## Start in three steps
 
-## What it can download
+1. **[Download SwiftSeed.exe](https://github.com/Charliee-dev/SwiftSeed/releases/latest/download/SwiftSeed.exe)** and open it.
+2. **Paste a link** to a file, or a magnet link. You can also open a `.torrent` file.
+3. **Click Download.** SwiftSeed shows the time left and tells you when it's ready.
 
-| Kind | Examples |
-| --- | --- |
-| Torrents | Magnet links and `.torrent` files |
-| Programs | EXE, MSI |
-| Archives and disc images | ZIP, RAR, 7Z, ISO |
-| Video and music | MP4, MKV, MP3, from a direct link to the file |
-| Documents and pictures | PDF, DOCX, JPG, PNG |
+> [!NOTE]
+> **Does Windows say "Windows protected your PC"?** It shows this for new apps without a paid certificate. Click **More info**, then **Run anyway**. To be sure you have the real file, compare its SHA-256 code with the one on the [release page](https://github.com/Charliee-dev/SwiftSeed/releases/latest).
 
-Any other file works too, as long as the link leads straight to the file.
+## What can it download?
 
-## What it cannot download
-
-- Videos or music from streaming sites such as YouTube, Netflix or Spotify.
-- Files that need you to be signed in to a website. Your browser keeps downloading those itself.
-- Files a page creates inside the browser, whose links start with `blob:`.
-- Links that open a web page instead of a file.
+| Works | Does not work |
+| :--- | :--- |
+| Torrents and magnet links | YouTube, Netflix, Spotify and other streaming sites |
+| Programs: EXE, MSI | Files you must sign in to a website to get |
+| ZIP, RAR, 7Z and ISO files | Links that open a web page instead of a file |
+| Videos, music, photos and documents, from a direct link | Files a page makes inside the browser (`blob:` links) |
 
 Only download and share what you have the right to.
 
-## Features
+## Why use it?
 
-- **Uses your full connection.** Ordinary files download over up to 8 connections at once. There is no speed limit unless you set one.
-- **Uses web mirrors.** Some torrents also name a website with the same files. SwiftSeed downloads from both, and checks every piece.
-- **Time left** on every download and the time it will finish, with an estimate before you start.
-- **Shows who made a program.** SwiftSeed checks the digital signature of finished EXE and MSI files from websites, and tells you if the maker cannot be verified.
-- **Carries on after anything.** If the internet drops, the PC shuts down or the power goes out, downloads continue from where they stopped. While something is unfinished, SwiftSeed reopens when you next sign in to Windows. You can turn that off in Settings. A few websites cannot continue a stopped download, so those files start again.
-- **Rescues expired links.** If a website's link runs out halfway, click the download on the site again. SwiftSeed checks that it is the same file and continues from where it stopped.
-- **Checks for viruses.** Finished programs, ZIP files and torrents with several files are checked by Windows Defender. If Windows thinks something may be harmful, you choose: delete it or keep it. SwiftSeed deletes nothing without asking. If Defender is off, SwiftSeed says the file was not checked.
-- **Saves mobile data.** Downloads wait on connections Windows marks as metered, such as many phone hotspots, and continue on ordinary Wi-Fi. **Download anyway** is one click.
-- **Downloads at night.** Choose the hours, for example 12 AM to 6 AM. The PC must be on, with SwiftSeed open.
-- **Sleep or shut down when everything is done**, with a one-minute countdown you can cancel.
-- **Waits when the drive is full**, says how much space to free up, and continues by itself.
-- **Checks if a file is genuine.** Paste the SHA-256 code from the official website, and SwiftSeed tells you whether the file matches.
-- **Pause and resume** whenever you like.
-- **Choose files** inside a torrent, and reuse files you already have.
-- **Finish by a set time.** Other torrents slow down if one is running late.
-- **Explains slow downloads** in plain words, and warns about files that can run code.
-- **Keeps the PC awake** while downloading. The screen can still turn off.
-- **Updates in one click.** SwiftSeed tells you when there is a new version and what changed, then installs it and carries on with your downloads.
-- **Light and dark**, following Windows.
+**Fast**
+- Uses up to 8 connections at once for ordinary files, with no speed limit unless you set one.
+- Shows the time left and the finish time for every download.
+- A red **Close other apps** button helps you free up internet for your downloads.
+
+**Reliable**
+- Carries on from where it stopped after a crash, a power cut or lost internet. A few websites don't allow this, so those files start again.
+- Continues an expired website link when you click the download on the site again.
+- Waits when your drive is full, and tells you how much space to free up.
+
+**Careful**
+- Asks Windows Defender to check finished programs, ZIP files and torrents. If something looks harmful, you choose to delete or keep it.
+- Checks whether a file is genuine, using the SHA-256 code from the official website.
+- Waits on metered connections, such as many phone hotspots, to save your mobile data.
+
+**Handy**
+- Downloads only at night, if you like, and can sleep or shut down the PC when finished.
+- Lets you choose which files to get from a torrent.
+- Updates in one click, and shows you what changed first.
+
+<table>
+<tr>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/files-dark.png"><img src="docs/files-light.png" alt="Choosing which files to download from a torrent"></picture></td>
+<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/settings-dark.png"><img src="docs/settings-light.png" alt="Settings for virus checks, mobile data and download hours"></picture></td>
+</tr>
+<tr>
+<td align="center">Choose the files you want</td>
+<td align="center">Settings in plain words</td>
+</tr>
+</table>
 
 ## Open browser downloads in SwiftSeed
 
-This uses a small add-on called **SwiftSpeedExtension**, which comes inside the EXE. It is for Microsoft Edge, Google Chrome and Brave, and has been tested in Edge and Brave.
+Add the free **SwiftSpeedExtension**, and downloads you click in Edge, Chrome or Brave open in SwiftSeed. It comes inside the app.
 
-1. Open SwiftSeed, click **Get the extension**, then **Download the extension**. It is saved in your Downloads folder as `SwiftSpeedExtension`.
-2. In your browser, go to `chrome://extensions` and turn on **Developer mode**.
-3. Click **Load unpacked** and choose the `SwiftSpeedExtension` folder. Keep that folder, because the browser needs it.
+1. In SwiftSeed, click **Settings**, then **App**, then **Get the extension**, and download it. It is saved in your Downloads folder.
+2. In your browser, open `chrome://extensions` and turn on **Developer mode**.
+3. Click **Load unpacked** and choose the `SwiftSpeedExtension` folder. Keep the folder, because the browser needs it.
 
-Clicking a download now opens it in SwiftSeed, even if SwiftSeed was closed. The browser's own download is cancelled only after SwiftSeed confirms it can get the same file. Otherwise, the browser carries on as usual. Downloads in private windows stay in the browser.
+If SwiftSeed can't get a file, your browser downloads it as usual. Downloads in private windows stay in the browser.
 
-SwiftSeed never opens the files it downloads. You decide when to run an installer.
+## Questions
 
-If you move the EXE, open it once from its new place so your browser can find it.
+<details>
+<summary><b>Is it safe?</b></summary>
+<br>
 
-## The red "Close other apps" button
+SwiftSeed has no adverts or tracking, and never opens the files it downloads. It also checks who made the programs you download from websites, and tells you if that can't be verified. Its own code is not public, so you can't inspect it. If you want a second opinion, check the EXE with a virus scanner you trust.
+</details>
 
-This lists other apps that are connected to the internet, so you can close them and leave more speed for your downloads.
+<details>
+<summary><b>What does it send over the internet?</b></summary>
+<br>
 
-**Unsaved work in the apps you close can be lost.** Nothing is ticked for you. Apps are first asked to close normally, so they can offer to save. Force closing is a separate second step. Windows itself and SwiftSeed are never listed.
+It connects to the sites and torrents you download from. It also asks GitHub now and then whether there is an update, and sends nothing about you or your downloads. You can turn that off in **Settings**, under **App**. As with every torrent app, people sharing the same torrent can see your internet address.
+</details>
 
-## Privacy
+<details>
+<summary><b>What happens if I turn off my PC during a download?</b></summary>
+<br>
 
-SwiftSeed has no account, adverts or tracking, and opens no web server on your PC. It asks GitHub now and then whether there is an update, and sends nothing about you or your downloads. You can turn that off in Settings, under App. Your list and settings stay in `%LOCALAPPDATA%\SwiftSeed`. As with every torrent app, people sharing the same torrent can see your internet address.
+The download continues when you sign in to Windows again. SwiftSeed opens by itself only while something is unfinished, and you can turn that off in **Settings**.
+</details>
 
-## Uninstall
+<details>
+<summary><b>What does "Close other apps" do?</b></summary>
+<br>
 
-Remove SwiftSpeedExtension from your browser, turn off "Open torrents with SwiftSeed" in Settings, then delete the EXE and the `%LOCALAPPDATA%\SwiftSeed` folder. Your downloads are kept.
+It lists apps that are connected to the internet, and you pick which ones to close. **Save your work first, because unsaved work in those apps can be lost.** Nothing is ticked for you, and Windows itself is never listed.
+</details>
+
+<details>
+<summary><b>It won't open. What can I do?</b></summary>
+<br>
+
+SwiftSeed needs Microsoft Edge WebView2. Windows 11 and most Windows 10 PCs already have it. If yours doesn't, get it free [from Microsoft](https://developer.microsoft.com/microsoft-edge/webview2/).
+</details>
+
+<details>
+<summary><b>I moved the EXE and browser downloads stopped opening in it.</b></summary>
+<br>
+
+Open SwiftSeed once from its new place, so your browser can find it again.
+</details>
+
+<details>
+<summary><b>How do I remove it?</b></summary>
+<br>
+
+Turn off "Open torrents with SwiftSeed" in **Settings**, and remove SwiftSpeedExtension from your browser. Then delete the EXE and the `%LOCALAPPDATA%\SwiftSeed` folder. Your downloads are kept.
+</details>
+
+**Found a problem or have an idea?** [Tell me here](https://github.com/Charliee-dev/SwiftSeed/issues/new).
 
 ## Licence
 
-SwiftSeed is free to use, but it is not open source. You may not copy, re-upload, modify or sell it. Please share a link to this page instead. The full terms are in [LICENSE](LICENSE).
+SwiftSeed is free to use, but it is not open source. You may not copy, re-upload, modify or sell it. Please share a link to this page instead. See the full [licence](LICENSE).
 
 It is built with open-source libraries, which keep their own licences: see [THIRD-PARTY.md](THIRD-PARTY.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Torrents run on [librqbit](https://github.com/ikatson/rqbit) 9.1.0 (Apache-2.0), changed to save progress sooner, finish the last pieces faster and use Windows-safe file names.
