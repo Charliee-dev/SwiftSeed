@@ -25,7 +25,7 @@ Free. No installation, account or adverts. About 10 MB, for Windows 10 and 11 (6
 ## Start in three steps
 
 1. **[Download SwiftSeed.exe](https://github.com/Charliee-dev/SwiftSeed/releases/latest/download/SwiftSeed.exe)** and open it.
-2. **Paste a link** to a file, or a magnet link. You can also open a `.torrent` file.
+2. **Paste a link** to a file, or a magnet link. You can also click a magnet link on a website, or open a `.torrent` file.
 3. **Click Download.** SwiftSeed shows the time left and tells you when it's ready.
 
 > [!NOTE]
@@ -123,10 +123,17 @@ SwiftSeed needs Microsoft Edge WebView2. Windows 11 and most Windows 10 PCs alre
 </details>
 
 <details>
-<summary><b>I moved the EXE and browser downloads stopped opening in it.</b></summary>
+<summary><b>Which app opens magnet links?</b></summary>
 <br>
 
-Open SwiftSeed once from its new place, so your browser can find it again.
+SwiftSeed does, unless another torrent app already opens them on your PC. You can change this in **Settings**, under **App**, with **Open torrents with SwiftSeed**. SwiftSeed remembers your choice.
+</details>
+
+<details>
+<summary><b>I moved the EXE and links stopped opening in it.</b></summary>
+<br>
+
+Open SwiftSeed once from its new place, so Windows and your browser can find it again.
 </details>
 
 <details>
