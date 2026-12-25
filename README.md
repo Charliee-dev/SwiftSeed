@@ -138,8 +138,14 @@ Turn off "Open torrents with SwiftSeed" in **Settings**, and remove SwiftSpeedEx
 
 **Found a problem or have an idea?** [Tell me here](https://github.com/Charliee-dev/SwiftSeed/issues/new).
 
+## Languages
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="docs/languages-dark.svg"><img src="docs/languages-light.svg" width="440" alt="Rust 56.9%, JavaScript 31.2%, CSS 5.7%, HTML 4.2%, Other 2.0%"></picture>
+
+The app is written in Rust, and its window in HTML, CSS and JavaScript.
+
 ## Licence
 
 SwiftSeed is free to use, but it is not open source. You may not copy, re-upload, modify or sell it. Please share a link to this page instead. See the full [licence](LICENSE).
 
-SwiftSeed is written in Rust, with a window made in HTML, CSS and JavaScript. It uses open-source libraries, which keep their own licences: see [THIRD-PARTY.md](THIRD-PARTY.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Torrents run on [librqbit](https://github.com/ikatson/rqbit) 9.1.0 (Apache-2.0), changed to save progress sooner, finish the last pieces faster and use Windows-safe file names.
+It uses open-source libraries, which keep their own licences: see [THIRD-PARTY.md](THIRD-PARTY.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Torrents run on [librqbit](https://github.com/ikatson/rqbit) 9.1.0 (Apache-2.0), changed to save progress sooner, finish the last pieces faster and use Windows-safe file names.
