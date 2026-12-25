@@ -130,6 +130,13 @@ SwiftSeed does, unless another torrent app already opens them on your PC. You ca
 </details>
 
 <details>
+<summary><b>It says Windows does not let it save in a folder. What can I do?</b></summary>
+<br>
+
+Your Windows account may only read that folder or drive. Choose another folder in **Settings**, such as Downloads. Then click **Try again**, or add the link again.
+</details>
+
+<details>
 <summary><b>I moved the EXE and links stopped opening in it.</b></summary>
 <br>
 
