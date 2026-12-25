@@ -40,6 +40,13 @@ Only download and share what you have the right to.
 - **Time left** on every download and the time it will finish, with an estimate before you start.
 - **Shows who made a program.** SwiftSeed checks the digital signature of finished EXE and MSI files from websites, and tells you if the maker cannot be verified.
 - **Carries on after anything.** If the internet drops, the PC shuts down or the power goes out, downloads continue from where they stopped. While something is unfinished, SwiftSeed reopens when you next sign in to Windows. You can turn that off in Settings. A few websites cannot continue a stopped download, so those files start again.
+- **Rescues expired links.** If a website's link runs out halfway, click the download on the site again. SwiftSeed checks that it is the same file and continues from where it stopped.
+- **Checks for viruses.** Finished programs, ZIP files and torrents with several files are checked by Windows Defender. If Windows thinks something may be harmful, you choose: delete it or keep it. SwiftSeed deletes nothing without asking. If Defender is off, SwiftSeed says the file was not checked.
+- **Saves mobile data.** Downloads wait on connections Windows marks as metered, such as many phone hotspots, and continue on ordinary Wi-Fi. **Download anyway** is one click.
+- **Downloads at night.** Choose the hours, for example 12 AM to 6 AM. The PC must be on, with SwiftSeed open.
+- **Sleep or shut down when everything is done**, with a one-minute countdown you can cancel.
+- **Waits when the drive is full**, says how much space to free up, and continues by itself.
+- **Checks if a file is genuine.** Paste the SHA-256 code from the official website, and SwiftSeed tells you whether the file matches.
 - **Pause and resume** whenever you like.
 - **Choose files** inside a torrent, and reuse files you already have.
 - **Finish by a set time.** Other torrents slow down if one is running late.
