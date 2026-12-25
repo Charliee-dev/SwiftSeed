@@ -44,6 +44,7 @@ Only download and share what you have the right to.
 - **Finish by a set time.** Other torrents slow down if one is running late.
 - **Explains slow downloads** in plain words, and warns about files that can run code.
 - **Keeps the PC awake** while downloading. The screen can still turn off.
+- **Updates in one click.** SwiftSeed tells you when there is a new version and what changed, then installs it and carries on with your downloads.
 - **Light and dark**, following Windows.
 
 ## Open browser downloads in SwiftSeed
@@ -68,7 +69,7 @@ This lists other apps that are connected to the internet, so you can close them 
 
 ## Privacy
 
-SwiftSeed has no account, adverts or tracking, and opens no web server on your PC. Your list and settings stay in `%LOCALAPPDATA%\SwiftSeed`. As with every torrent app, people sharing the same torrent can see your internet address.
+SwiftSeed has no account, adverts or tracking, and opens no web server on your PC. It asks GitHub now and then whether there is an update, and sends nothing about you or your downloads. You can turn that off in Settings, under Advanced. Your list and settings stay in `%LOCALAPPDATA%\SwiftSeed`. As with every torrent app, people sharing the same torrent can see your internet address.
 
 ## Uninstall
 

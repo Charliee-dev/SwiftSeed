@@ -25,6 +25,7 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | base64 v0.23.1 | MIT OR Apache-2.0 | https://github.com/marshallpierce/rust-base64 |
 | bitflags v2.13.2 | MIT OR Apache-2.0 | https://github.com/bitflags/bitflags |
 | bitvec v1.1.1 | MIT | https://github.com/bitvecto-rs/bitvec |
+| block-buffer v0.12.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/utils |
 | bstr v1.14.0 | MIT OR Apache-2.0 | https://github.com/BurntSushi/bstr |
 | byteorder v1.5.1 | Unlicense OR MIT | https://github.com/BurntSushi/byteorder |
 | bytes v1.12.2 | MIT | https://github.com/tokio-rs/bytes |
@@ -34,6 +35,7 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | chrono v0.4.46 | MIT OR Apache-2.0 | https://github.com/chronotope/chrono |
 | compression-codecs v0.4.49 | MIT OR Apache-2.0 | https://github.com/Nullus157/async-compression |
 | compression-core v0.4.34 | MIT OR Apache-2.0 | https://github.com/Nullus157/async-compression |
+| const-oid v0.10.3 | Apache-2.0 OR MIT | https://github.com/RustCrypto/formats |
 | const_panic v0.2.17 | Zlib | https://github.com/rodrimati1992/const_panic/ |
 | cookie v0.18.4 | MIT OR Apache-2.0 | https://github.com/SergioBenitez/cookie-rs |
 | core_detect v1.0.0 | MIT/Apache-2.0 | https://github.com/thomcc/core_detect |
@@ -41,6 +43,7 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | crc32fast v1.5.6 | MIT OR Apache-2.0 | https://github.com/srijs/rust-crc32fast |
 | crossbeam-channel v0.5.17 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam |
 | crossbeam-utils v0.8.23 | MIT OR Apache-2.0 | https://github.com/crossbeam-rs/crossbeam |
+| crypto-common v0.2.2 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
 | crypto-hash v0.3.4 | MIT | https://github.com/malept/crypto-hash |
 | darling v0.24.1 | MIT | https://github.com/TedDriggs/darling |
 | darling_core v0.24.1 | MIT | https://github.com/TedDriggs/darling |
@@ -48,10 +51,10 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | dashmap v6.2.1 | MIT | https://github.com/xacrimon/dashmap |
 | data-encoding v2.11.1 | MIT | https://github.com/ia0/data-encoding |
 | deranged v0.5.9 | MIT OR Apache-2.0 | https://github.com/jhpratt/deranged |
+| digest v0.11.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/traits |
 | directories v6.0.0 | MIT OR Apache-2.0 | https://github.com/soc/directories-rs |
 | dirs-sys v0.5.0 | MIT OR Apache-2.0 | https://github.com/dirs-dev/dirs-sys-rs |
 | displaydoc v0.2.7 | MIT OR Apache-2.0 | https://github.com/yaahc/displaydoc |
-| displaydoc v0.2.7 | MIT OR Apache-2.0 | https://github.com/yaahc/displaydoc (*) |
 | dontfrag v1.0.2 | MIT OR Apache-2.0 | https://github.com/nicbn/dontfrag-rs |
 | dpi v0.1.2 | Apache-2.0 AND MIT | https://github.com/rust-windowing/winit |
 | dunce v1.0.5 | CC0-1.0 OR MIT-0 OR Apache-2.0 | https://gitlab.com/kornelski/dunce |
@@ -89,6 +92,7 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | http-body-util v0.1.5 | MIT | https://github.com/hyperium/http-body |
 | httparse v1.10.1 | MIT OR Apache-2.0 | https://github.com/seanmonstar/httparse |
 | httpdate v1.0.4 | MIT OR Apache-2.0 | https://github.com/pyfisch/httpdate |
+| hybrid-array v0.4.16 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hybrid-array |
 | hyper v1.13.1 | MIT | https://github.com/hyperium/hyper |
 | hyper-tls v0.6.0 | MIT/Apache-2.0 | https://github.com/hyperium/hyper-tls |
 | hyper-util v0.1.22 | MIT | https://github.com/hyperium/hyper-util |
@@ -189,13 +193,13 @@ Built into SwiftSeed.exe. Each keeps its own licence.
 | serde v1.0.230 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
 | serde_core v1.0.230 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
 | serde_derive v1.0.230 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde |
-| serde_derive v1.0.230 | MIT OR Apache-2.0 | https://github.com/serde-rs/serde (*) |
 | serde_html_form v0.2.8 | MIT | https://github.com/jplatte/serde_html_form |
 | serde_json v1.0.157 | MIT OR Apache-2.0 | https://github.com/serde-rs/json |
 | serde_path_to_error v0.1.20 | MIT OR Apache-2.0 | https://github.com/dtolnay/path-to-error |
 | serde_urlencoded v0.7.1 | MIT/Apache-2.0 | https://github.com/nox/serde_urlencoded |
 | serde_with v3.25.0 | MIT OR Apache-2.0 | https://github.com/jonasbb/serde_with/ |
 | serde_with_macros v3.25.0 | MIT OR Apache-2.0 | https://github.com/jonasbb/serde_with/ |
+| sha2 v0.11.3 | MIT OR Apache-2.0 | https://github.com/RustCrypto/hashes |
 | simd-adler32 v0.3.10 | MIT | https://github.com/mcountryman/simd-adler32 |
 | simdutf8 v0.1.5 | MIT OR Apache-2.0 | https://github.com/rusticstuff/simdutf8 |
 | size_format v1.0.2 | MIT OR Apache-2.0 | https://github.com/aticu/size_format |
