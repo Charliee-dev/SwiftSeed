@@ -15,10 +15,7 @@ Free. No installation, account or adverts. About 10 MB, for Windows 10 and 11 (6
 <img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css&logoColor=white" alt="CSS">
 <img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="docs/app-dark.png">
-  <img src="docs/app-light.png" width="860" alt="SwiftSeed downloading a video, a program and a ZIP file, with the time left for each">
-</picture>
+<img src="docs/app.png" width="860" alt="SwiftSeed downloading a video, a program and a ZIP file, with the time left for each">
 
 </div>
 
@@ -66,8 +63,8 @@ Only download and share what you have the right to.
 
 <table>
 <tr>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/files-dark.png"><img src="docs/files-light.png" alt="Choosing which files to download from a torrent"></picture></td>
-<td width="50%"><picture><source media="(prefers-color-scheme: dark)" srcset="docs/settings-dark.png"><img src="docs/settings-light.png" alt="Settings for virus checks, mobile data and download hours"></picture></td>
+<td width="50%"><img src="docs/files.png" alt="Choosing which files to download from a torrent"></td>
+<td width="50%"><img src="docs/settings.png" alt="Settings for virus checks, mobile data and download hours"></td>
 </tr>
 <tr>
 <td align="center">Choose the files you want</td>
