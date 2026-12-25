@@ -10,6 +10,11 @@
 
 Free. No installation, account or adverts. About 10 MB, for Windows 10 and 11 (64-bit).
 
+<img src="https://img.shields.io/badge/Rust-b7410e?style=flat-square&logo=rust&logoColor=white" alt="Rust">
+<img src="https://img.shields.io/badge/HTML-e34f26?style=flat-square&logo=html5&logoColor=white" alt="HTML">
+<img src="https://img.shields.io/badge/CSS-1572b6?style=flat-square&logo=css&logoColor=white" alt="CSS">
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="docs/app-dark.png">
   <img src="docs/app-light.png" width="860" alt="SwiftSeed downloading a video, a program and a ZIP file, with the time left for each">
@@ -137,4 +142,4 @@ Turn off "Open torrents with SwiftSeed" in **Settings**, and remove SwiftSpeedEx
 
 SwiftSeed is free to use, but it is not open source. You may not copy, re-upload, modify or sell it. Please share a link to this page instead. See the full [licence](LICENSE).
 
-It is built with open-source libraries, which keep their own licences: see [THIRD-PARTY.md](THIRD-PARTY.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Torrents run on [librqbit](https://github.com/ikatson/rqbit) 9.1.0 (Apache-2.0), changed to save progress sooner, finish the last pieces faster and use Windows-safe file names.
+SwiftSeed is written in Rust, with a window made in HTML, CSS and JavaScript. It uses open-source libraries, which keep their own licences: see [THIRD-PARTY.md](THIRD-PARTY.md) and [THIRD-PARTY-LICENSES.txt](THIRD-PARTY-LICENSES.txt). Torrents run on [librqbit](https://github.com/ikatson/rqbit) 9.1.0 (Apache-2.0), changed to save progress sooner, finish the last pieces faster and use Windows-safe file names.
