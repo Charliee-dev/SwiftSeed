@@ -77,7 +77,7 @@ This lists other apps that are connected to the internet, so you can close them 
 
 ## Privacy
 
-SwiftSeed has no account, adverts or tracking, and opens no web server on your PC. It asks GitHub now and then whether there is an update, and sends nothing about you or your downloads. You can turn that off in Settings, under Advanced. Your list and settings stay in `%LOCALAPPDATA%\SwiftSeed`. As with every torrent app, people sharing the same torrent can see your internet address.
+SwiftSeed has no account, adverts or tracking, and opens no web server on your PC. It asks GitHub now and then whether there is an update, and sends nothing about you or your downloads. You can turn that off in Settings, under App. Your list and settings stay in `%LOCALAPPDATA%\SwiftSeed`. As with every torrent app, people sharing the same torrent can see your internet address.
 
 ## Uninstall
 
